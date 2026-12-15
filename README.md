@@ -1,4 +1,5 @@
 # AI Evaluation Pipeline
+[![Top language](https://img.shields.io/github/languages/top/karitselmuthu/ai-evaluation-pipeline?style=flat-square)](https://github.com/karitselmuthu/ai-evaluation-pipeline/languages)
 
 An end-to-end, automated evaluation pipeline to assess LLM outputs for quality, accuracy, safety, and performance as outlined in the system architecture.
 
